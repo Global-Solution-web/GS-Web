@@ -2,23 +2,23 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vortex Data</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="./CSS/estilo.css">
 </head>
+
 <body>
 
-<h1>Vortex Data</h1>
-
-<script src="./JS/script.js"></script>
-</body>
-</html>
-
 <header>
-    <h1>Vortex Data</h1>
+<div class="container nav">
+    <h1 class="logo">Vortex Data</h1>
 
     <nav>
-        <ul>
-            <li><a href="#problema">Problema</a></li>
+    <ul>
+        <li><a href="#problema">Problema</a></li>
         <li><a href="#tecnologia">Tecnologia</a></li>
         <li><a href="#objetivos">Objetivos</a></li>
         <li><a href="#publico">Público</a></li>
@@ -26,14 +26,26 @@
         <li><a href="#aplicacao">Aplicação</a></li>
         <li><a href="#quiz">Quiz</a></li>
         <li><a href="#contato">Contato</a></li>
-
-        </ul>
+    </ul>
     </nav>
+</div>
 </header>
 
+<!-- TEMAS -->
+
+<div class="temas">
+    <button onclick="trocarTema('tema1')">Tema Azul</button>
+    <button onclick="trocarTema('tema2')">Tema Verde</button>
+    <button onclick="trocarTema('tema3')">Tema Escuro</button>
+</div>
+
 <section class="hero">
-    <h2>Global Solution Front-End</h2>
+<div class="container">
+    <h2>Global Solution / Front-End</h2>
+</div>
 </section>
+
+<!-- PROBLEMA -->
 
 <section id="problema" class="section">
 <div class="container flex">
@@ -48,7 +60,12 @@
         <p>Acaba gerando prejuízos financeiros.</p>
     </div>
 
-    <section id="tecnologia" class="section alt">
+</div>
+</section>
+
+<!-- TECNOLOGIA -->
+
+<section id="tecnologia" class="section alt">
 <div class="container flex">
 
     <div>
@@ -80,6 +97,8 @@
 </div>
 </section>
 
+<!-- PUBLICO -->
+
 <section id="publico" class="section alt">
 <div class="container flex">
 
@@ -94,6 +113,8 @@
 
 </div>
 </section>
+
+<!-- BENEFICIOS -->
 
 <section id="beneficios" class="section">
 <div class="container flex">
@@ -110,7 +131,6 @@
 </div>
 </section>
 
-
 <!-- APLICAÇÃO -->
 
 <section id="aplicacao" class="section alt">
@@ -123,10 +143,11 @@
         <p>Previsões climáticas baseadas em dados de satélites.</p>
     </div>
 
-    <img src="./imagens/pexels-nc-farm-bureau-mark-16678079.jpg" alt="Imagem aplicação">
+    <img src="./imagens/pexels-nc-farm-bgureau-mark-16678079.jpg" alt="Imagem aplicação">
 
 </div>
 </section>
+
 
 <!-- SLIDESHOW -->
 
