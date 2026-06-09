@@ -72,8 +72,6 @@ alert("Formulário enviado com sucesso!");
 
 // TEMAS
 
-function trocarTema(tema){
-
-document.body.className = tema;
-
+function trocarTema(tema) {
+    document.body.className = tema;
 }

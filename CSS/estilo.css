@@ -101,3 +101,164 @@ nav ul {
     display: none;
 }
 }
+/* =========================
+   TEMAS
+========================= */
+
+.temas {
+    text-align: center;
+    padding: 20px;
+}
+
+.temas button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: var(--primary);
+    color: white;
+    transition: 0.3s;
+}
+
+.temas button:hover {
+    background: var(--accent);
+}
+
+.tema1 {
+    --primary: #0d47a1;
+    --secondary: #1976d2;
+    --accent: #64b5f6;
+    --bg: #eef5ff;
+    --text: #222;
+}
+
+.tema2 {
+    --primary: #1b5e20;
+    --secondary: #2e7d32;
+    --accent: #66bb6a;
+    --bg: #e8fff0;
+    --text: #222;
+}
+
+.tema3 {
+    --primary: #0d1b2a;
+    --secondary: #1b263b;
+    --accent: #e0a80d;
+    --bg: #121212;
+    --text: #ffffff;
+}
+
+
+.slideshow {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.slideshow img {
+    width: 100%;
+    max-width: 700px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+
+#quiz {
+    padding: 60px 0;
+}
+
+#quiz h2 {
+    margin-bottom: 20px;
+}
+
+#quiz p {
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+#quiz input[type="radio"] {
+    margin: 8px;
+}
+
+#quiz button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+}
+
+#quiz button:hover {
+    background: var(--accent);
+}
+
+#resultado {
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    color: green;
+}
+
+
+
+#contato {
+    padding: 60px 0;
+}
+
+#formContato {
+    max-width: 700px;
+    margin: auto;
+}
+
+#formContato input,
+#formContato textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#formContato textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#formContato button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+}
+
+#formContato button:hover {
+    background: var(--accent);
+}
+
+
+
+@media (max-width: 768px) {
+
+    .slideshow img {
+        height: 250px;
+    }
+
+    .temas button {
+        width: 90%;
+        margin: 5px auto;
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
