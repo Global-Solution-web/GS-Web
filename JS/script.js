@@ -48,7 +48,7 @@ document.getElementById("resultado").innerHTML =
 
 document.getElementById("formContato")
 .addEventListener("submit", function(e){
-
+    
 e.preventDefault();
 
 let nome =
@@ -73,5 +73,6 @@ alert("Formulário enviado com sucesso!");
 // TEMAS
 
 function trocarTema(tema) {
-    document.body.className = tema;
+    document.body.classList.remove("tema1", "tema2", "tema3");
+    document.body.classList.add(tema);
 }
